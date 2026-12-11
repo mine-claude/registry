@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-24",
+  "updated": "2026-12-10",
   "mods": [
     {
       "id": "chapelaria",
@@ -224,6 +224,26 @@
       "sha256": "2844d3784733f1bb7cd4d3b4e085e97680d8fdebf02f0f6aca572d5411b65b97",
       "size": 3456,
       "icon": "https://raw.githubusercontent.com/mine-claude/mod-baus-reforcados/main/icon.png"
+    },
+    {
+      "id": "hollow_echo",
+      "name": "O Eco Oco",
+      "repo": "mine-claude/horror-test-mod",
+      "version": "0.5.0",
+      "side": "both",
+      "description": "Mod de terror psicológico e mistério: Filmadora 3D com imagem ao vivo no LCD, Visão Noturna e Zoom, 7 criaturas procedurais 3D (incluindo Fantasma da Câmera invisível a olho nu, Espreitador das Árvores e Urubus), neblina Silent Hill, Chuva de Sangue, mão 3D na lente, fazendas amaldiçoadas e 18 sons 3D HRTF. Comandos /eco.",
+      "tags": [
+        "oficial",
+        "terror",
+        "mobs",
+        "camera",
+        "audio",
+        "estruturas"
+      ],
+      "download": "https://github.com/mine-claude/horror-test-mod/releases/download/v0.5.0/hollow_echo-0.5.0.mcmod",
+      "sha256": "388c945c7db89c72c59c11b44aefa29b69c25bf6ee2be4f1767a278552e2c9fe",
+      "size": 2502101,
+      "icon": "https://raw.githubusercontent.com/mine-claude/horror-test-mod/main/icon.png"
     }
   ]
 }
